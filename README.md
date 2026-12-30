@@ -1,4 +1,4 @@
-![YUYUdaxigua · Independent creator building AI agents](hero.png)
+![Aisukora · Independent creator building AI agents](hero.png)
 
 ## AI 时代的个人创造者
 
